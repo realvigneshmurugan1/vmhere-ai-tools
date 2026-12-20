@@ -1,2 +1,2 @@
 # vmhere-ai-tools
-Replica of the @dvkexbt AI tools drop page
+Replica of the @visumurugan AI tools drop page
